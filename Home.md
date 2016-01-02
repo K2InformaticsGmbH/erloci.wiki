@@ -7,7 +7,8 @@ Read the [README](https://github.com/K2InformaticsGmbH/erloci/blob/master/README
 **Create a driver instance**
 ```erlang
 application:start(erloci).
-OciPort = erloci:new([{logging, true}, {env, [{"NLS_LANG", "GERMAN_SWITZERLAND.AL32UTF8"}]}]).
+OciPort = erloci:new([{logging, true},
+ {env, [{"NLS_LANG", "GERMAN_SWITZERLAND.AL32UTF8"}]}]).
 ```
 _note the use of optional environment variable(s)_ `NLS_LANG` _which effects OCI directly (transparent to erloci)_
 
